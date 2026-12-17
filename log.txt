@@ -1246,3 +1246,7 @@
 2026-12-16T20:37:19.408857+00:00  fetched 153 tasks
 2026-12-16T20:37:19.409130+00:00  Refund sweep: 0 refunded ($0), 0 errored, 59 outside 72h window, 34 already refunded, 26 not removed.
 2026-12-16T20:37:19.525914+00:00  === refund_bot run end ===
+2026-12-17T17:27:27.348897+00:00  === refund_bot run start ===
+2026-12-17T17:27:29.558628+00:00  fetched 153 tasks
+2026-12-17T17:27:29.558939+00:00  Refund sweep: 0 refunded ($0), 0 errored, 59 outside 72h window, 34 already refunded, 26 not removed.
+2026-12-17T17:27:29.711870+00:00  === refund_bot run end ===
