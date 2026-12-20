@@ -1258,3 +1258,12 @@
 2026-12-19T16:16:55.247284+00:00  fetched 153 tasks
 2026-12-19T16:16:55.247584+00:00  Refund sweep: 0 refunded ($0), 0 errored, 59 outside 72h window, 34 already refunded, 26 not removed.
 2026-12-19T16:16:55.334685+00:00  === refund_bot run end ===
+2026-12-20T15:53:53.652897+00:00  === discover run start ===
+2026-12-20T15:54:49.765821+00:00    fetch failed for r/evbetting: HTTP Error 500: Internal Server Error
+2026-12-20T15:55:45.890001+00:00    fetch failed for r/positiveevbetting: HTTP Error 500: Internal Server Error
+2026-12-20T15:56:41.975858+00:00    fetch failed for r/arbitragebetting: HTTP Error 500: Internal Server Error
+2026-12-20T15:57:38.166573+00:00    fetch failed for r/algobetting: HTTP Error 500: Internal Server Error
+2026-12-20T15:58:34.563134+00:00    fetch failed for r/dfsports: HTTP Error 500: Internal Server Error
+2026-12-20T15:59:29.777087+00:00    fetch failed for r/sportsbettingpicks: HTTP Error 500: Internal Server Error
+2026-12-20T16:00:25.474168+00:00    fetch failed for r/sportsbetting: HTTP Error 500: Internal Server Error
+2026-12-20T16:00:25.474823+00:00  === discover end: 0 threads written to _reddit_discovery.csv ===
