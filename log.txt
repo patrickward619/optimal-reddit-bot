@@ -1304,3 +1304,7 @@
 2026-12-27T17:15:13.038992+00:00    fetch failed for r/sportsbettingpicks: HTTP Error 500: Internal Server Error
 2026-12-27T17:16:09.256082+00:00    fetch failed for r/sportsbetting: HTTP Error 500: Internal Server Error
 2026-12-27T17:16:09.256946+00:00  === discover end: 0 threads written to _reddit_discovery.csv ===
+2026-12-27T17:38:28.599719+00:00  === refund_bot run start ===
+2026-12-27T17:38:32.131677+00:00  fetched 153 tasks
+2026-12-27T17:38:32.131959+00:00  Refund sweep: 0 refunded ($0), 0 errored, 59 outside 72h window, 34 already refunded, 26 not removed.
+2026-12-27T17:38:32.268568+00:00  === refund_bot run end ===
